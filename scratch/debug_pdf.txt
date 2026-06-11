@@ -1,0 +1,3 @@
+typeof pdf: object
+keys: AbortException, FormatError, InvalidPDFException, Line, LineDirection, LineStore, PDFParse, PasswordException, Point, Rectangle, ResponseException, Shape, Table, UnknownErrorException, VerbosityLevel, getException
+toString: [object Module]
